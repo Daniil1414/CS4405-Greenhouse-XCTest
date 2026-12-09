@@ -1,0 +1,26 @@
+Building for debugging...
+[0/3] Write swift-version--1BA0962812E73E12.txt
+Build complete! (0.11s)
+Test Suite 'All tests' started at 2026-12-09 21:00:21.245
+Test Suite 'debug.xctest' started at 2026-12-09 21:00:21.247
+Test Suite 'TemperatureConverterTests' started at 2026-12-09 21:00:21.247
+Test Case 'TemperatureConverterTests.testAbsoluteZero' started at 2026-12-09 21:00:21.247
+Test Case 'TemperatureConverterTests.testAbsoluteZero' passed (0.001 seconds)
+Test Case 'TemperatureConverterTests.testBelowAbsoluteZero' started at 2026-12-09 21:00:21.248
+Test Case 'TemperatureConverterTests.testBelowAbsoluteZero' passed (0.0 seconds)
+Test Case 'TemperatureConverterTests.testConversionConsistency' started at 2026-12-09 21:00:21.248
+Test Case 'TemperatureConverterTests.testConversionConsistency' passed (0.0 seconds)
+Test Case 'TemperatureConverterTests.testMissingReading' started at 2026-12-09 21:00:21.248
+Test Case 'TemperatureConverterTests.testMissingReading' passed (0.0 seconds)
+Test Case 'TemperatureConverterTests.testNonFiniteReadings' started at 2026-12-09 21:00:21.248
+Test Case 'TemperatureConverterTests.testNonFiniteReadings' passed (0.0 seconds)
+Test Case 'TemperatureConverterTests.testSensorRange' started at 2026-12-09 21:00:21.249
+Test Case 'TemperatureConverterTests.testSensorRange' passed (0.0 seconds)
+Test Case 'TemperatureConverterTests.testStandardConversions' started at 2026-12-09 21:00:21.249
+Test Case 'TemperatureConverterTests.testStandardConversions' passed (0.0 seconds)
+Test Suite 'TemperatureConverterTests' passed at 2026-12-09 21:00:21.249
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'debug.xctest' passed at 2026-12-09 21:00:21.249
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'All tests' passed at 2026-12-09 21:00:21.249
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
