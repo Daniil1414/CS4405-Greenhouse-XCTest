@@ -1,0 +1,11 @@
+Building for debugging...
+[0/3] Write swift-version--1BA0962812E73E12.txt
+Build complete! (0.11s)
+Test Suite 'Selected tests' started at 2026-12-09 21:00:26.428
+Test Suite 'TemperatureConverterTests' started at 2026-12-09 21:00:26.434
+Test Case 'TemperatureConverterTests.testStandardConversions' started at 2026-12-09 21:00:26.434
+Test Case 'TemperatureConverterTests.testStandardConversions' passed (0.001 seconds)
+Test Suite 'TemperatureConverterTests' passed at 2026-12-09 21:00:26.435
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'Selected tests' passed at 2026-12-09 21:00:26.435
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
